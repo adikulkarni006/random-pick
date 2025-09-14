@@ -1,0 +1,12 @@
+.ticket {
+    border: 1px solid #f5487f;
+    border-radius: 15px;
+    font-size: 50px;
+    color: #1f306e;
+}
+
+h3 {
+    font-size: 30px;
+    color: #f5487f;
+
+}
